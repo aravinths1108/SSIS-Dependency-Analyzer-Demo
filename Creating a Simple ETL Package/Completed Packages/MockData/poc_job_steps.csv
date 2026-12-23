@@ -1,0 +1,2 @@
+JobName,StepID,StepName,Subsystem,ServerName,Schedule,EntryPackage
+Demo.SimpleETL,1,Run Lesson 1 Package,SSIS,DEMO-SQL-001,Daily 06:00,Lesson 1.dtsx
